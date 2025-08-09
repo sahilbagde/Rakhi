@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Raksha Bandhan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body class="bg-gray-100">
+
+    <div class="animated-gradient absolute inset-0 z-0"></div>
+    <div id="background-elements" class="absolute inset-0 z-0 overflow-hidden"></div>
+    <div id="confetti-container" class="absolute inset-0 w-full h-full pointer-events-none"></div>
+
+    <main class="relative z-10 flex flex-col items-center justify-center min-h-screen p-4 text-center text-gray-800">
+        <header class="mb-8">
+            <h1 class="font-playfair text-4xl md:text-6xl font-bold text-pink-800 drop-shadow-lg">Happy Raksha Bandhan</h1>
+            <p class="mt-2 text-lg md:text-xl text-gray-700">Celebrate the bond of love and protection.</p>
+        </header>
+
+        <div class="scene w-full max-w-sm h-72 md:h-80">
+            <div id="greeting-card" class="card relative w-full h-full">
+
+                <div class="card-face absolute w-full h-full rounded-xl shadow-2xl overflow-hidden bg-black">
+                    <video id="rakhi-video" class="w-full h-full object-cover" preload="metadata" muted playsinline>
+                        <source src="assets/Video.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div id="play-overlay" class="absolute inset-0 bg-black bg-opacity-40 flex flex-col items-center justify-center cursor-pointer transition-opacity duration-300">
+                        <span class="text-white text-2xl font-semibold bg-black bg-opacity-40 px-6 py-3 rounded-lg backdrop-blur-sm">Click Me..</span>
+                    </div>
+                </div>
+
+                <div class="card-face card-face-back absolute w-full h-full rounded-xl shadow-2xl bg-rose-50 flex flex-col items-center justify-center p-6 md:p-8">
+                    <div class="text-center">
+                        <p class="text-gray-700 text-lg md:text-xl italic">
+                            "Raksha Bandhan ke is pavitra avsar par meri dua hai ki tumhari zindagi hamesha khushiyon se bhari rahe, har manzil tumhe asaani se mile, aur humara yeh pyar ka bandhan hamesha bana rahe. Happy Raksha Bandhan"
+                        </p>
+                        <p class="mt-8 text-pink-600 font-semibold text-lg">- Sahil Bagde</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
